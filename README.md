@@ -99,6 +99,15 @@ High-risk systems under Annex III need technical documentation **before** market
 
 **Architecture-first Annex IV:** [docs/eu-ai-act-annex-iv-from-architecture.md](docs/eu-ai-act-annex-iv-from-architecture.md)
 
+**Stack traceability examples (Annex IV §2 → code):**
+
+| Stack | Example |
+|-------|---------|
+| Flask | [examples/annex-iv-flask.md](examples/annex-iv-flask.md) |
+| FastAPI | [examples/annex-iv-fastapi.md](examples/annex-iv-fastapi.md) |
+| Django | [examples/annex-iv-django.md](examples/annex-iv-django.md) |
+| NestJS | [examples/annex-iv-nestjs.md](examples/annex-iv-nestjs.md) |
+
 ---
 
 ## FAQ

@@ -33,6 +33,15 @@ From one blueprint with `compliance.eu_ai_act: true`:
 
 Same genome → same ZIP on regenerate (deterministic lowering).
 
+## Stack-specific traceability examples
+
+| Stack | Sample Annex IV §2 row |
+|-------|------------------------|
+| Flask | [examples/annex-iv-flask.md](../examples/annex-iv-flask.md) |
+| FastAPI | [examples/annex-iv-fastapi.md](../examples/annex-iv-fastapi.md) |
+| Django | [examples/annex-iv-django.md](../examples/annex-iv-django.md) |
+| NestJS | [examples/annex-iv-nestjs.md](../examples/annex-iv-nestjs.md) |
+
 ## Not legal advice
 
 Archiet produces **consulting-grade drafts** for engineering and product teams. Engage qualified EU AI Act counsel before notified-body filing.
