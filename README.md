@@ -107,6 +107,10 @@ High-risk systems under Annex III need technical documentation **before** market
 | FastAPI | [examples/annex-iv-fastapi.md](examples/annex-iv-fastapi.md) |
 | Django | [examples/annex-iv-django.md](examples/annex-iv-django.md) |
 | NestJS | [examples/annex-iv-nestjs.md](examples/annex-iv-nestjs.md) |
+| Laravel | [examples/annex-iv-laravel.md](examples/annex-iv-laravel.md) |
+| Go Chi | [examples/annex-iv-go.md](examples/annex-iv-go.md) |
+| Rails | [examples/annex-iv-rails.md](examples/annex-iv-rails.md) |
+| .NET | [examples/annex-iv-dotnet.md](examples/annex-iv-dotnet.md) |
 
 ---
 
