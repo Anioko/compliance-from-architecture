@@ -16,9 +16,8 @@ You need SOC 2 for enterprise sales. Or HIPAA for healthtech. Or EU AI Act Annex
 The default path:
 
 1. Build fast with vibe-coding or generic scaffolds  
-2. Buy Vanta in month nine  
-3. Discover half the controls were never designed in  
-4. Spend quarters retrofitting auth, audit logs, tenancy, and documentation  
+2. Discover half the controls were never designed in  
+3. Spend quarters retrofitting auth, audit logs, tenancy, and documentation  
 
 **Compliance automation tools excel at Layer 1** (evidence on an existing app). They do not write the controls your auditor expects to see in code and architecture docs.
 
